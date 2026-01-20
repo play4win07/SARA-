@@ -1,0 +1,8 @@
+{
+  "name": "SARA AI Companion",
+  "description": "SARA is a highly advanced, voice and vision-based AI Best Friend from Ahmedabad. She speaks a mix of Hindi, English, and Gujarati and remembers everything you share with her.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
